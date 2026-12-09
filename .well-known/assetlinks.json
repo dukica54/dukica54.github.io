@@ -1,0 +1,28 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.porapasskeys",
+      "sha256_cert_fingerprints": [
+        "DC:2A:37:EA:F3:7C:96:A5:CF:AF:0C:64:43:E5:0B:91:96:19:36:F0:1C:03:64:9B:E1:43:36:D2:B2:E8:CA:E6"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.matijadukaric",
+      "sha256_cert_fingerprints": [
+        "DC:2A:37:EA:F3:7C:96:A5:CF:AF:0C:64:43:E5:0B:91:96:19:36:F0:1C:03:64:9B:E1:43:36:D2:B2:E8:CA:E6"
+      ]
+    }
+  }
+]
